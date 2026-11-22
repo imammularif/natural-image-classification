@@ -53,7 +53,7 @@ To guarantee strict evaluation unbiased by data leakage, the dataset was determi
 The network topology utilizes consecutive convolutional filtering layers to automatically extract contextual image textures and spatial relationships:
 
 ```mermaid
-graph TD
+graph LR
     A[Input Image: 150x150x3] --> B[Conv2D + ReLU Layers]
     B --> C[MaxPooling2D Layers]
     C --> D[Dropout Layer: 0.5 Regularization]
