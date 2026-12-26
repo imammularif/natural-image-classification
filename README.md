@@ -1,7 +1,7 @@
 # 📸 Natural Image Classification using CNN
 
 <p align="center">
-  <img src="BG.png" alt="Natural Image Classification using CNN" width="100%" />
+  <img src="https://github.com/imammularif/natural-image-classification/blob/main/assets/BG.png" alt="Natural Image Classification using CNN" width="100%" />
 </p>
 
 A high-performance Deep Learning computer vision system utilizing a custom Convolutional Neural Network (CNN) architecture to classify natural images into 8 distinct categorical classes.
