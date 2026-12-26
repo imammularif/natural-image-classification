@@ -1,5 +1,9 @@
 # 📸 Natural Image Classification using CNN
 
+<p align="center">
+  <img src="BG.png" alt="Natural Image Classification using CNN" width="100%" />
+</p>
+
 A high-performance Deep Learning computer vision system utilizing a custom Convolutional Neural Network (CNN) architecture to classify natural images into 8 distinct categorical classes.
 
 [![TensorFlow](https://img.shields.io/badge/TensorFlow-2.x-orange?logo=tensorflow)](https://www.tensorflow.org/)
